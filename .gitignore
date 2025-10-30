@@ -1,0 +1,15 @@
+node_modules
+.next
+.vercel
+.env
+.env.local
+*.zip
+.DS_Store
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.turbo
+.env
+.env.local
+.env
+.env.local
